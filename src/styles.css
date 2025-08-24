@@ -1,0 +1,58 @@
+:root {
+  --brand: #0d6efd;
+  --bg: #f7f9fc;
+  --card: #ffffff;
+  --muted: #6c757d;
+  --shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+body {
+  background: var(--bg);
+}
+
+.hero {
+  background: linear-gradient(135deg, rgba(13,110,253,0.10), rgba(13,110,253,0.04));
+  border-radius: 16px;
+  padding: 48px 24px;
+  box-shadow: var(--shadow);
+}
+
+.hero h1 {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.turf-card {
+  border: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform .15s ease, box-shadow .15s ease;
+  background: var(--card);
+}
+
+.turf-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+}
+
+.turf-img {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.badge-loc {
+  background: rgba(13,110,253,0.12);
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+.price-tag {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.footer-muted {
+  color: var(--muted);
+}

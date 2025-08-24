@@ -1,0 +1,126 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@turf.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "email": "john@user.com",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "name": "Spoorthi B",
+      "email": "spoorthib708@gmail.com",
+      "password": "spoo123",
+      "role": "user",
+      "id": 3
+    }
+  ],
+  "turfs": [
+    {
+      "id": 1,
+      "title": "Soccer Turf - Downtown Arena",
+      "location": "MG Road, Bengaluru",
+      "price": 900,
+      "description": "Full-size 11v11 field with night lights and locker rooms",
+      "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 2,
+      "title": "Futsal Court - City Hub",
+      "location": "Indiranagar",
+      "price": 600,
+      "description": "Premium 5-a-side turf with scoreboards",
+      "image": "https://images.unsplash.com/photo-1486286701208-1d58e9338013?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 3,
+      "title": "Cricket Nets (Lane A)",
+      "location": "Koramangala",
+      "price": 350,
+      "description": "45-minute slot, bowling machine available (extra)",
+      "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 4,
+      "title": "Cricket Nets (Lane B)",
+      "location": "Koramangala",
+      "price": 300,
+      "description": "45-minute slot, manual bowling only",
+      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 5,
+      "title": "7-A-Side Turf",
+      "location": "HSR Layout",
+      "price": 700,
+      "description": "High-quality turf with seating for spectators",
+      "image": "https://images.unsplash.com/photo-1518600506278-4e8ef466b810?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 6,
+      "title": "Badminton Court (Indoor)",
+      "location": "Jayanagar",
+      "price": 250,
+      "description": "Wooden court with LED lighting, per hour",
+      "image": "https://images.unsplash.com/photo-1566576753871-781c1e1a35c6?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 7,
+      "title": "Tennis Court (Clay)",
+      "location": "Whitefield",
+      "price": 500,
+      "description": "Clay court, bring your own rackets",
+      "image": "https://images.unsplash.com/photo-1505672678657-cc7037095e2c?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 8,
+      "title": "Tennis Court (Hard)",
+      "location": "Whitefield",
+      "price": 550,
+      "description": "Hard court, evening slots available",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 9,
+      "title": "Basketball Court",
+      "location": "BTM Layout",
+      "price": 450,
+      "description": "Full court with breakaway rims and benches",
+      "image": "https://images.unsplash.com/photo-1505842465776-3acb3953f8bf?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": 10,
+      "title": "Hockey Turf (Half)",
+      "location": "Yelahanka",
+      "price": 650,
+      "description": "Half-field booking, professional grade turf",
+      "image": "https://images.unsplash.com/photo-1577412647305-991150c7d163?q=80&w=1200&auto=format&fit=crop"
+    }
+  ],
+  "cart": [
+    {
+      "userId": 3,
+      "turfId": 1,
+      "title": "Soccer Turf - Downtown Arena",
+      "price": 900,
+      "quantity": 1,
+      "id": 1
+    },
+    {
+      "userId": 3,
+      "turfId": 4,
+      "title": "Cricket Nets (Lane B)",
+      "price": 300,
+      "quantity": 1,
+      "id": 2
+    }
+  ],
+  "bookings": []
+}
